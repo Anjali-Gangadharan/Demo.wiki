@@ -15,3 +15,4 @@ This table is example:
 
 
 Welcome to the Demo wiki!
+[anjali.gangadharan@example.com](mailto:anjali.gangadharan@example.com)
