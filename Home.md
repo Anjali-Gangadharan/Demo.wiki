@@ -9,7 +9,7 @@ This table is example:
 |Row3|The demo content|Num3|
 
 ## Image Insertion
-
+![](https://github.com/Anjali-Gangadharan/Demo/blob/main/Sheets_doubts_30_07.png)
 
 ### mail address
 
