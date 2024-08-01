@@ -1,4 +1,4 @@
-# HEADING 1
+# TABLE INSERTION
 This is the demo content;
 This table is example:
 
@@ -8,10 +8,10 @@ This table is example:
 |Row2|The demo content|Num2|
 |Row3|The demo content|Num3|
 
-## Heading 2
+## Image Insertion
 
 
-### heading 3
+### mail address
 
 
 Welcome to the Demo wiki!
