@@ -1,3 +1,9 @@
+# Table Of Content
+1.[section 1](#Section-1) <br>
+2.[section 1.1](#section-1.1) <br>
+3.[section 2](#section-2) <br>
+
+
 # TABLE INSERTION
 This is the demo content;
 This table is example:
